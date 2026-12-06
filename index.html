@@ -1,0 +1,1029 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fff8f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1e1a19" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<title>ScanDrop</title>
+<script>
+  (function () { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); })();
+</script>
+<style>
+  :root {
+    --bg:#fff8f6; --card:#f5eeeb; --tip:#ede3cc; --on-tip:#3b3524;
+    --pri:#7d5747; --on-pri:#ffffff; --pri-c:#f6dbd2; --on-pri-c:#30140b;
+    --tx:#201a18; --mut:#6f625e; --head:#6b4f45; --line:#e7dcd8; --track:#e4d7d2;
+    --err:#ba1a1a; --err-c:#ffdad6; --ok:#3f6b3a;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme=light]) {
+      --bg:#1e1a19; --card:#2e2625; --tip:#4e4837; --on-tip:#eae1c8;
+      --pri:#e8bdad; --on-pri:#442a1f; --pri-c:#57463f; --on-pri-c:#ffdbd0;
+      --tx:#ede0dc; --mut:#c0b0ab; --head:#e7c3b7; --line:#3e3432; --track:#4a3f3c;
+      --err:#ffb4ab; --err-c:#5c1d17; --ok:#a6d49c;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme=dark] {
+    --bg:#1e1a19; --card:#2e2625; --tip:#4e4837; --on-tip:#eae1c8;
+    --pri:#e8bdad; --on-pri:#442a1f; --pri-c:#57463f; --on-pri-c:#ffdbd0;
+    --tx:#ede0dc; --mut:#c0b0ab; --head:#e7c3b7; --line:#3e3432; --track:#4a3f3c;
+    --err:#ffb4ab; --err-c:#5c1d17; --ok:#a6d49c;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display:none !important; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--tx);
+         padding: max(20px, env(safe-area-inset-top)) 18px 40px; transition: background .25s, color .25s; }
+  .wrap { max-width:560px; margin:0 auto; }
+  body.pc .wrap { max-width:1040px; }
+  .serif { font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif; font-weight:400; }
+  .brand { display:flex; align-items:center; gap:8px; margin:18px 2px -14px; font-weight:700; font-size:15px; color:var(--head); letter-spacing:.2px; }
+  .brand img { width:28px; height:28px; }
+  header { display:flex; align-items:center; justify-content:space-between; margin:26px 2px 18px; gap:12px; }
+  h1 { font-size:36px; margin:0; letter-spacing:-.5px; line-height:1.05; }
+  .theme { border:0; background:var(--pri-c); color:var(--on-pri-c); border-radius:999px; padding:9px 14px;
+           font:600 14px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; display:flex; align-items:center; gap:6px; cursor:pointer; flex:none; }
+  .theme svg { width:18px; height:18px; }
+  .tip { display:flex; gap:14px; align-items:center; background:var(--tip); color:var(--on-tip); border-radius:20px;
+         padding:14px 18px; font-size:14px; line-height:1.4; margin-bottom:16px; }
+  .tip svg { width:22px; height:22px; flex:none; }
+  .card { background:var(--card); border-radius:28px; padding:18px 20px; }
+  .card-title { font-size:22px; color:var(--head); margin:0 0 14px; }
+
+  /* tlačítka */
+  .pill { border:0; border-radius:999px; padding:10px 18px; font:600 14px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; cursor:pointer; white-space:nowrap; }
+  .pill.filled { background:var(--pri); color:var(--on-pri); }
+  .pill.tonal { background:var(--pri-c); color:var(--on-pri-c); }
+  .pill.outlined { background:transparent; color:var(--pri); box-shadow:inset 0 0 0 1.5px var(--pri); }
+  .pill:disabled { opacity:.4; cursor:default; }
+  .pill.small { padding:7px 13px; font-size:13px; }
+
+  /* ---------- PC ---------- */
+  .grid { display:grid; grid-template-columns: 360px 1fr; gap:16px; align-items:start; }
+  @media (max-width: 820px) { .grid { grid-template-columns: 1fr; } }
+  .qrcard { text-align:center; position:sticky; top:16px; }
+  .qr { background:#fff; border-radius:20px; padding:14px; width:100%; max-width:300px; margin:0 auto; aspect-ratio:1; display:flex; align-items:center; justify-content:center; }
+  .qr svg { width:100%; height:100%; display:block; }
+  .qr.off { opacity:.25; }
+  .status { display:flex; align-items:center; justify-content:center; gap:8px; margin:14px 0 4px; font-size:14px; color:var(--tx); }
+  .dot { width:9px; height:9px; border-radius:50%; background:var(--mut); flex:none; }
+  .status.ok .dot { background:var(--ok); }
+  .status.wait .dot { background:#d39b3a; animation:pulse 1.2s ease-in-out infinite; }
+  .status.err .dot { background:var(--err); }
+  .status.err { color:var(--err); }
+  @keyframes pulse { 50% { opacity:.3; } }
+  .url { font-size:12px; color:var(--mut); word-break:break-all; margin:2px 6px 14px; }
+  .btns { display:flex; gap:8px; justify-content:center; flex-wrap:wrap; }
+  .save { display:flex; align-items:center; gap:12px; padding:14px 18px; margin-bottom:14px; flex-wrap:wrap; }
+  .save .where { flex:1; min-width:180px; font-size:14px; color:var(--mut); line-height:1.35; }
+  .save .where b { color:var(--tx); font-weight:600; }
+  .empty { text-align:center; color:var(--mut); padding:46px 20px; font-size:15px; line-height:1.5; }
+  .empty .big { font-size:24px; color:var(--head); display:block; margin-bottom:6px; }
+  .req { margin-bottom:14px; padding:18px 20px 14px; }
+  .req.new { box-shadow:0 0 0 2px var(--pri); }
+  .actions { display:flex; gap:8px; justify-content:flex-end; margin-top:12px; flex-wrap:wrap; }
+  .actions .left { margin-right:auto; }
+  li .chk { width:18px; height:18px; accent-color:var(--pri); flex:none; margin:0; cursor:pointer; }
+  li label.row { cursor:pointer; align-items:center; }
+  .thumb { width:52px; height:52px; border-radius:12px; object-fit:cover; flex:none; background:var(--track); cursor:pointer; }
+  .fileline { display:flex; gap:12px; align-items:center; }
+  .fileline .grow { flex:1; min-width:0; }
+  .linkbox { background:var(--bg); border-radius:16px; padding:12px 14px; font-size:15px; word-break:break-word; white-space:pre-wrap; margin-top:4px; }
+  .linkbox a { color:var(--pri); }
+
+  /* ---------- mobil (odesílání) ---------- */
+  .conn { display:flex; align-items:center; gap:10px; background:var(--card); border-radius:999px; padding:10px 16px; font-size:14px; margin-bottom:14px; }
+  .conn.err { color:var(--err); }
+  .conn.ok .dot { background:var(--ok); }
+  .conn.wait .dot { background:#d39b3a; animation:pulse 1.2s ease-in-out infinite; }
+  .conn.err .dot { background:var(--err); }
+  .pick { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px;
+          width:100%; padding:30px 16px; border-radius:28px; background:var(--card);
+          border:2px dashed var(--pri); color:var(--head); cursor:pointer; -webkit-tap-highlight-color:transparent; }
+  .pick.drag { background:var(--pri-c); }
+  .pick.off { opacity:.45; pointer-events:none; }
+  .pick .big { font-size:26px; }
+  .pick small { color:var(--mut); font-size:14px; }
+  .pick .circle { width:56px; height:56px; border-radius:50%; background:var(--pri); color:var(--on-pri);
+                  display:flex; align-items:center; justify-content:center; margin-bottom:8px; }
+  .pick .circle svg { width:28px; height:28px; }
+  input[type=file] { display:none; }
+  #batches { margin-top:16px; }
+  .batch { background:var(--card); border-radius:28px; padding:18px 20px 8px; margin-bottom:14px; }
+  .bhead { display:flex; align-items:center; gap:12px; padding:0 0 10px; }
+  .bhead .msg { flex:1; font-size:19px; color:var(--head); line-height:1.2;
+                font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif; min-width:0; }
+  .bhead .msg small { display:block; font:400 13px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; color:var(--mut); margin-top:3px; }
+  .bhead button { border:0; background:var(--pri-c); color:var(--on-pri-c); border-radius:999px; padding:8px 14px; font-size:14px; font-weight:600; cursor:pointer; }
+  .spin { width:22px; height:22px; border:3px solid var(--track); border-top-color:var(--pri); border-radius:50%; animation:sp .9s linear infinite; flex:none; }
+  @keyframes sp { to { transform:rotate(360deg); } }
+  .icon { width:24px; height:24px; flex:none; border-radius:6px; display:flex; align-items:center; justify-content:center; font-size:14px; font-weight:700; }
+  .icon.ok, .icon.up { background:var(--pri); color:var(--on-pri); }
+  .icon.no { background:var(--err-c); color:var(--err); }
+  ul { list-style:none; padding:0; margin:0; }
+  li { border-top:1px solid var(--line); padding:11px 0; }
+  .row { display:flex; justify-content:space-between; gap:10px; align-items:baseline; }
+  .name { font-size:15px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; min-width:0; flex:1; }
+  .st { font-size:13px; color:var(--mut); white-space:nowrap; }
+  .bar { height:6px; background:var(--track); border-radius:3px; margin-top:8px; overflow:hidden; display:none; }
+  .bar > i { display:block; height:100%; width:0; background:var(--pri); transition:width .15s; }
+  li.up .bar, li.done .bar { display:block; }
+  li.done .st { color:var(--pri); font-weight:600; }
+  li.fail .st, li.skip .st { color:var(--err); font-weight:600; }
+  li.skip .name { color:var(--mut); text-decoration:line-through; }
+  .link { background:var(--card); border-radius:28px; padding:16px 18px 18px; margin-top:14px; }
+  .link-head { font-size:21px; color:var(--head); margin:0 2px 10px; display:flex; align-items:center; gap:8px; }
+  .link-head svg { width:20px; height:20px; }
+  .link-row { display:flex; gap:10px; }
+  .link input { flex:1; min-width:0; font-size:16px; color:var(--tx); background:var(--bg); border:1.5px solid var(--line);
+                border-radius:999px; padding:12px 16px; outline:none; -webkit-appearance:none; }
+  .link input:focus { border-color:var(--pri); }
+  .link .send { border:0; background:var(--pri); color:var(--on-pri); border-radius:999px; padding:0 20px; font-size:16px; font-weight:600; }
+  .link .send:disabled { opacity:.4; }
+  li .text { font-size:15px; word-break:break-word; white-space:pre-wrap; color:var(--tx); }
+  li.skip .text { color:var(--mut); text-decoration:line-through; }
+  .hint { margin-top:22px; font-size:13px; color:var(--mut); text-align:center; line-height:1.5; }
+  .fatal { text-align:center; padding:40px 20px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand"><img src="data:image/png;base64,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" alt="">ScanDrop</div>
+  <header>
+    <h1 class="serif" id="title">ScanDrop</h1>
+    <button class="theme" id="theme" type="button" aria-label="Switch theme"></button>
+  </header>
+
+  <!-- ================= PC: přijímá ================= -->
+  <section id="pc" hidden>
+    <div class="tip">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 21h6v-1.5H9V21zm3-19a7 7 0 0 0-4 12.74V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.26A7 7 0 0 0 12 2z"/></svg>
+      <div>Scan the code with your phone's camera, pick files there and accept them here. Files go straight from the phone to this PC, nothing is uploaded to a server. Keep this tab open.</div>
+    </div>
+    <div class="grid">
+      <div class="card qrcard">
+        <div class="card-title serif">Scan with your phone</div>
+        <div class="qr off" id="qr"></div>
+        <div class="status wait" id="pcStatus"><span class="dot"></span><span class="txt">Starting…</span></div>
+        <div class="url" id="pcUrl"></div>
+        <div class="btns">
+          <button class="pill tonal" id="copyUrl" type="button">Copy link</button>
+          <button class="pill outlined" id="newCode" type="button">New code</button>
+        </div>
+      </div>
+      <div>
+        <div class="card save">
+          <div class="where" id="saveWhere"></div>
+          <button class="pill tonal" id="pickFolder" type="button" hidden>Choose folder</button>
+          <button class="pill outlined" id="notify" type="button" hidden>Notify me</button>
+        </div>
+        <div id="reqs"></div>
+        <div class="card empty" id="empty"><span class="big serif">Nothing received yet</span>Files and links from your phone will show up here.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= mobil: odesílá ================= -->
+  <section id="phone" hidden>
+    <div class="conn wait" id="conn"><span class="dot"></span><span class="txt">Connecting to your PC…</span></div>
+
+    <label class="pick off" id="pick">
+      <span class="circle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4"/><path d="M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg></span>
+      <span class="big serif">Choose files</span>
+      <small>photos, videos, anything – several at once</small>
+      <input type="file" id="file" multiple>
+    </label>
+
+    <form class="link" id="linkForm" autocomplete="off">
+      <div class="link-head serif"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 10a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg>Send a link</div>
+      <div class="link-row">
+        <input id="linkInput" type="text" inputmode="url" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Paste a link or any text">
+        <button type="submit" class="send" id="linkSend" disabled>Send</button>
+      </div>
+    </form>
+
+    <div id="batches"></div>
+    <p class="hint">Keep this page open and your phone unlocked while sending.<br>Tip: to send original photos, pick them via <b>Browse</b> instead of the Photo Library.</p>
+  </section>
+
+  <div class="card fatal" id="fatal" hidden></div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+<script>
+/* ---------------- motiv ---------------- */
+(function () {
+  var btn = document.getElementById('theme');
+  var modes = ['auto', 'light', 'dark'];
+  var icons = {
+    auto: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18V4a8 8 0 0 1 0 16z"/></svg>Auto',
+    light: '<svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="5"/><path d="M12 1v3M12 20v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M1 12h3M20 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Light',
+    dark: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>Dark'
+  };
+  function current() { var t = localStorage.getItem('theme'); return modes.indexOf(t) >= 0 ? t : 'auto'; }
+  function apply(m) {
+    if (m === 'auto') document.documentElement.removeAttribute('data-theme');
+    else document.documentElement.setAttribute('data-theme', m);
+    btn.innerHTML = icons[m];
+  }
+  btn.addEventListener('click', function () {
+    var m = modes[(modes.indexOf(current()) + 1) % modes.length];
+    localStorage.setItem('theme', m);
+    apply(m);
+  });
+  apply(current());
+})();
+</script>
+<script>
+(function () {
+  'use strict';
+  var PREFIX = 'scandrop-';
+  var CHUNK = 64 * 1024;           // velikost jedné zprávy v datovém kanálu
+  var READ = 1024 * 1024;          // kolik čteme ze souboru najednou
+  var HIGH = 8 * 1024 * 1024;      // nad tolik v bufferu čekáme
+  var MAX_KEPT = 25;
+  var $ = function (id) { return document.getElementById(id); };
+
+  function fmt(b) {
+    if (b < 1024) return b + ' B';
+    if (b < 1048576) return (b / 1024).toFixed(0) + ' kB';
+    if (b < 1073741824) return (b / 1048576).toFixed(1) + ' MB';
+    return (b / 1073741824).toFixed(2) + ' GB';
+  }
+  function esc(s) { var d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
+  function rid(n) {
+    var a = 'abcdefghijkmnpqrstuvwxyz23456789', s = '', r = crypto.getRandomValues(new Uint8Array(n));
+    for (var i = 0; i < n; i++) s += a[r[i] % a.length];
+    return s;
+  }
+  function word(n) { return n === 1 ? 'file' : 'files'; }
+  function isUrl(t) { return /^https?:\/\/\S+$/i.test(t.trim()); }
+  function isImage(n) { return /\.(jpe?g|png|gif|webp|bmp|avif|svg)$/i.test(n); }
+  function mimeFor(n) {
+    var m = /\.([a-z0-9]+)$/i.exec(n); var e = m ? m[1].toLowerCase() : '';
+    return ({ jpg:'image/jpeg', jpeg:'image/jpeg', png:'image/png', gif:'image/gif', webp:'image/webp', heic:'image/heic', heif:'image/heif',
+              bmp:'image/bmp', avif:'image/avif', svg:'image/svg+xml', mov:'video/quicktime', mp4:'video/mp4', m4v:'video/mp4',
+              pdf:'application/pdf', txt:'text/plain', zip:'application/zip' })[e] || 'application/octet-stream';
+  }
+  function ago(t) {
+    var s = Math.round((Date.now() - t) / 1000);
+    if (s < 45) return 'just now';
+    if (s < 3600) return Math.round(s / 60) + ' min ago';
+    return new Date(t).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+  }
+  function fatal(msg) {
+    $('pc').hidden = true; $('phone').hidden = true;
+    $('fatal').hidden = false; $('fatal').innerHTML = msg;
+  }
+
+  if (typeof Peer === 'undefined') {
+    fatal('<span class="serif" style="font-size:22px;color:var(--head)">Could not load ScanDrop</span><p>Check your internet connection and reload the page.</p>');
+    return;
+  }
+
+  var m = /^#to=([a-z0-9]{6,32})$/.exec(location.hash);
+  if (m) sender(m[1]); else receiver();
+
+  // ======================================================================
+  //  PC – přijímá soubory
+  // ======================================================================
+  function receiver() {
+    document.body.classList.add('pc');
+    $('pc').hidden = false;
+    $('title').textContent = 'Send to this PC';
+
+    var id = localStorage.getItem('pcId');
+    if (!/^[a-z0-9]{12}$/.test(id || '')) { id = rid(12); localStorage.setItem('pcId', id); }
+    var peer = null, retries = 0, conns = [], reqs = [], folder = null, gen = 0;
+
+    // ---------- QR ----------
+    function linkUrl() { return location.origin + location.pathname + '#to=' + id; }
+    function drawQr() {
+      var q = qrcode(0, 'M');
+      q.addData(linkUrl());
+      q.make();
+      $('qr').innerHTML = q.createSvgTag({ cellSize: 4, margin: 0, scalable: true });
+      $('pcUrl').textContent = linkUrl();
+    }
+    drawQr();
+
+    $('copyUrl').onclick = function () {
+      copy(linkUrl()).then(function () { flash($('copyUrl'), 'Copied'); });
+    };
+    $('newCode').onclick = function () {
+      if (!confirm('Create a new code? The old QR code and link will stop working.')) return;
+      id = rid(12); localStorage.setItem('pcId', id);
+      drawQr();
+      retries = 0;
+      restart();
+    };
+
+    // ---------- spojení se signalizačním serverem ----------
+    function setStatus(kind, text) {
+      $('pcStatus').className = 'status ' + kind;
+      $('pcStatus').querySelector('.txt').textContent = text;
+      $('qr').classList.toggle('off', kind !== 'ok');
+    }
+    function updateStatus() {
+      if (!peer || !peer.open) return;
+      var n = conns.length;
+      if (n === 0) setStatus('ok', 'Ready – waiting for your phone');
+      else setStatus('ok', 'Connected: ' + conns.map(function (c) { return c.device || 'phone'; }).join(', '));
+    }
+    function restart() {
+      if (peer) { try { peer.destroy(); } catch (e) {} }
+      peer = null;
+      start();
+    }
+    function start() {
+      var my = ++gen;
+      setStatus('wait', 'Connecting…');
+      var p = new Peer(PREFIX + id, { debug: 0 });
+      peer = p;
+      p.on('open', function () { if (my !== gen) return; retries = 0; updateStatus(); });
+      p.on('connection', function (c) { if (my === gen) onConn(c); else c.close(); });
+      p.on('disconnected', function () {
+        if (my !== gen || p.destroyed) return;
+        setStatus('wait', 'Reconnecting…');
+        setTimeout(function () { if (my === gen && !p.destroyed && p.disconnected) { try { p.reconnect(); } catch (e) {} } }, 2000);
+      });
+      p.on('error', function (e) {
+        if (my !== gen) return;
+        if (e.type === 'unavailable-id') {
+          // po obnovení stránky server chvíli drží staré ID
+          try { p.destroy(); } catch (x) {}
+          if (++retries <= 8) { setStatus('wait', 'Waiting for the previous session to close…'); setTimeout(function () { if (my === gen) start(); }, 3000); }
+          else setStatus('err', 'ScanDrop is already open in another tab or window.');
+          return;
+        }
+        if (e.type === 'network' || e.type === 'server-error' || e.type === 'socket-error' || e.type === 'socket-closed') {
+          setStatus('err', 'No connection to the internet – retrying…');
+          setTimeout(function () { if (my === gen) restart(); }, 5000);
+        }
+      });
+    }
+    start();
+
+    // ---------- kam ukládat ----------
+    function renderSave() {
+      if (folder) $('saveWhere').innerHTML = 'Saving to folder <b>' + esc(folder.name) + '</b>';
+      else $('saveWhere').innerHTML = 'Saving to your browser\'s <b>Downloads</b> folder.' +
+        (window.showDirectoryPicker ? ' For big videos pick a folder instead – files are written straight to disk.' : '');
+      $('pickFolder').hidden = !window.showDirectoryPicker;
+      $('pickFolder').textContent = folder ? 'Change folder' : 'Choose folder';
+    }
+    $('pickFolder').onclick = function () {
+      window.showDirectoryPicker({ id: 'scandrop', mode: 'readwrite', startIn: 'downloads' })
+        .then(function (h) { folder = h; renderSave(); })
+        .catch(function () {});
+    };
+    renderSave();
+
+    // ---------- oznámení ----------
+    function renderNotify() {
+      $('notify').hidden = !('Notification' in window) || Notification.permission !== 'default';
+    }
+    $('notify').onclick = function () { Notification.requestPermission().then(renderNotify); };
+    renderNotify();
+    function notify(body) {
+      if (!document.hidden) return;
+      if ('Notification' in window && Notification.permission === 'granted') {
+        try { var n = new Notification('ScanDrop', { body: body, icon: document.querySelector('link[rel=icon]').href }); n.onclick = function () { window.focus(); n.close(); }; } catch (e) {}
+      }
+    }
+    function updateTitle() {
+      var n = reqs.filter(function (r) { return r.state === 'pending'; }).length;
+      document.title = (n ? '(' + n + ') ' : '') + 'ScanDrop';
+    }
+
+    // ---------- příchozí spojení z mobilu ----------
+    function onConn(c) {
+      c.device = 'phone';
+      c.rx = null;
+      c.chain = Promise.resolve();
+      c.on('open', function () { conns.push(c); updateStatus(); });
+      c.on('data', function (d) { onData(c, d); });
+      c.on('close', function () { onGone(c); });
+      c.on('error', function () { onGone(c); });
+    }
+    function onGone(c) {
+      var i = conns.indexOf(c);
+      if (i < 0) return;
+      conns.splice(i, 1);
+      if (c.rx && !c.rx.ignore) abortRx(c, 'Connection lost');
+      reqs.forEach(function (r) {
+        if (r.conn !== c) return;
+        if (r.state === 'pending') { r.state = 'gone'; render(r); }
+        else if (r.state === 'accepted') {
+          r.files.forEach(function (f) { if (f.state === 'waiting' || f.state === 'receiving') f.state = 'failed'; });
+          checkDone(r); render(r);
+        }
+      });
+      updateStatus(); updateTitle();
+    }
+    function send(c, obj) { try { if (c.open) c.dataChannel.send(JSON.stringify(obj)); } catch (e) {} }
+    function find(c, rid) {
+      for (var i = 0; i < reqs.length; i++) if (reqs[i].conn === c && reqs[i].id === rid) return reqs[i];
+      return null;
+    }
+
+    function onData(c, d) {
+      if (typeof d !== 'string') { onChunk(c, d); return; }
+      var msg; try { msg = JSON.parse(d); } catch (e) { return; }
+      if (!msg || typeof msg.t !== 'string') return;
+      switch (msg.t) {
+        case 'hello': c.device = String(msg.device || 'phone').slice(0, 40); updateStatus(); break;
+        case 'offer': onOffer(c, msg); break;
+        case 'link': onLink(c, msg); break;
+        case 'cancel': onCancel(c, msg); break;
+        case 'begin': onBegin(c, msg); break;
+        case 'end': onEnd(c, msg); break;
+      }
+    }
+
+    function addReq(r) {
+      reqs.unshift(r);
+      r.el = document.createElement('div');
+      r.el.className = 'card req new';
+      $('reqs').insertBefore(r.el, $('reqs').firstChild);
+      // nejstarší dokončené pryč
+      while (reqs.length > MAX_KEPT) {
+        var idx = -1;
+        for (var i = reqs.length - 1; i >= 0; i--) if (finished(reqs[i])) { idx = i; break; }
+        if (idx < 0) break;
+        var gone = reqs.splice(idx, 1)[0];
+        gone.el.remove();
+        gone.files && gone.files.forEach(function (f) { if (f.preview) URL.revokeObjectURL(f.preview); });
+      }
+      $('empty').hidden = true;
+      render(r); updateTitle();
+    }
+    function finished(r) { return r.state !== 'pending' && r.state !== 'accepted'; }
+
+    function onOffer(c, msg) {
+      if (typeof msg.id !== 'string' || !Array.isArray(msg.files) || !msg.files.length || msg.files.length > 500 || find(c, msg.id)) return;
+      var files = [];
+      for (var i = 0; i < msg.files.length; i++) {
+        var f = msg.files[i];
+        if (!f || typeof f.n !== 'string' || typeof f.s !== 'number' || f.s < 0) return;
+        files.push({ name: f.n.slice(0, 255) || 'file', size: f.s, sel: true, state: 'offered', got: 0 });
+      }
+      var r = { kind: 'files', id: msg.id, conn: c, device: c.device, files: files, state: 'pending', time: Date.now() };
+      addReq(r);
+      notify(c.device + ' wants to send ' + files.length + ' ' + word(files.length));
+    }
+    function onLink(c, msg) {
+      if (typeof msg.id !== 'string' || typeof msg.text !== 'string' || !msg.text.trim() || msg.text.length > 16000 || find(c, msg.id)) return;
+      var r = { kind: 'link', id: msg.id, conn: c, device: c.device, text: msg.text, state: 'pending', time: Date.now() };
+      addReq(r);
+      notify(c.device + ' sent a ' + (isUrl(r.text) ? 'link' : 'note'));
+    }
+    function onCancel(c, msg) {
+      var r = find(c, msg.id);
+      if (!r) return;
+      if (c.rx && !c.rx.ignore && c.rx.r === r) abortRx(c, 'Cancelled');
+      if (r.state === 'pending') r.state = 'cancelled';
+      else if (r.state === 'accepted') {
+        r.files.forEach(function (f) { if (f.state === 'waiting') f.state = 'skipped'; });
+        checkDone(r);
+        if (r.state === 'accepted') r.state = 'done';
+      }
+      render(r); updateTitle();
+    }
+
+    function accept(r) {
+      if (r.state !== 'pending') return;
+      var sel = r.files.map(function (f) { return f.sel; });
+      if (sel.indexOf(true) < 0) { decline(r); return; }
+      r.state = 'accepted';
+      r.files.forEach(function (f) { f.state = f.sel ? 'waiting' : 'skipped'; });
+      send(r.conn, { t: 'decision', id: r.id, accept: sel });
+      render(r); updateTitle();
+    }
+    function decline(r) {
+      if (r.state !== 'pending') return;
+      r.state = 'declined';
+      if (r.kind === 'files') send(r.conn, { t: 'decision', id: r.id, accept: r.files.map(function () { return false; }) });
+      else send(r.conn, { t: 'linkDone', id: r.id, outcome: 'declined' });
+      render(r); updateTitle();
+    }
+    function linkAction(r, how) {
+      if (r.state !== 'pending' && r.state !== 'done') return;
+      if (how === 'open') window.open(r.text.trim(), '_blank', 'noopener');
+      else copy(r.text);
+      if (r.state === 'pending') {
+        r.state = 'done'; r.outcome = how === 'open' ? 'opened' : 'copied';
+        send(r.conn, { t: 'linkDone', id: r.id, outcome: r.outcome });
+      }
+      render(r); updateTitle();
+    }
+
+    // ---------- příjem dat ----------
+    function onBegin(c, msg) {
+      var r = find(c, msg.id);
+      var f = r && r.kind === 'files' && r.files[msg.i];
+      if (!f || r.state !== 'accepted' || f.state !== 'waiting') { c.rx = { ignore: true }; return; }
+      var rx = { r: r, f: f, i: msg.i, chunks: [], got: 0, err: null, writable: null, entry: null, dir: folder };
+      c.rx = rx;
+      f.state = 'receiving'; f.got = 0;
+      if (rx.dir) {
+        c.chain = c.chain.then(function () {
+          return uniqueName(rx.dir, safeName(f.name)).then(function (name) {
+            rx.entry = name;
+            return rx.dir.getFileHandle(name, { create: true });
+          }).then(function (h) { rx.handle = h; return h.createWritable(); })
+            .then(function (w) { rx.writable = w; });
+        }).catch(function (e) { rx.err = e || 'write'; });
+      }
+      dirty(r);
+    }
+    function onChunk(c, buf) {
+      var rx = c.rx;
+      if (!rx || rx.ignore || !(buf instanceof ArrayBuffer)) return;
+      rx.got += buf.byteLength;
+      rx.f.got = rx.got;
+      if (rx.got > rx.f.size) rx.err = rx.err || 'size';
+      if (rx.dir) {
+        c.chain = c.chain.then(function () { if (!rx.err && rx.writable) return rx.writable.write(buf); })
+          .catch(function (e) { rx.err = e || 'write'; });
+      } else if (!rx.err) rx.chunks.push(buf);
+      dirty(rx.r);
+    }
+    function onEnd(c, msg) {
+      var rx = c.rx;
+      c.rx = null;
+      if (!rx || rx.ignore || rx.r.id !== msg.id || rx.i !== msg.i) return;
+      c.chain = c.chain.then(function () {
+        var ok = !rx.err && rx.got === rx.f.size;
+        if (rx.dir) {
+          if (!rx.writable) return false;
+          if (ok) return rx.writable.close().then(function () {
+            rx.f.savedAs = rx.entry;
+            if (isImage(rx.f.name)) return rx.handle.getFile().then(function (file) { rx.f.preview = URL.createObjectURL(file); });
+          }).then(function () { return true; });
+          return rx.writable.abort().then(function () { return rx.dir.removeEntry(rx.entry); }).catch(function () {}).then(function () { return false; });
+        }
+        if (!ok) return false;
+        var blob = new Blob(rx.chunks, { type: mimeFor(rx.f.name) });
+        rx.chunks = null;
+        download(blob, rx.f.name);
+        rx.f.savedAs = rx.f.name;
+        if (isImage(rx.f.name) && blob.size < 60 * 1048576) rx.f.preview = URL.createObjectURL(blob);
+        return true;
+      }).catch(function () { return false; }).then(function (ok) {
+        rx.f.state = ok ? 'done' : 'failed';
+        send(c, { t: 'saved', id: rx.r.id, i: rx.i, ok: !!ok });
+        checkDone(rx.r);
+        render(rx.r);
+      });
+    }
+    function abortRx(c, why) {
+      var rx = c.rx;
+      c.rx = null;
+      if (!rx || rx.ignore) return;
+      rx.err = why; rx.chunks = null;
+      rx.f.state = 'failed';
+      if (rx.dir) c.chain = c.chain.then(function () {
+        if (rx.writable) return rx.writable.abort().then(function () { return rx.dir.removeEntry(rx.entry); });
+      }).catch(function () {});
+      checkDone(rx.r);
+      render(rx.r);
+    }
+    function checkDone(r) {
+      if (r.state !== 'accepted') return;
+      var open = r.files.some(function (f) { return f.state === 'waiting' || f.state === 'receiving'; });
+      if (!open) r.state = 'done';
+    }
+
+    function safeName(n) {
+      n = n.replace(/[\\/:*?"<>|\x00-\x1f]/g, '_').replace(/^[ .]+|[ .]+$/g, '');
+      return n || 'file';
+    }
+    function uniqueName(dir, name) {
+      var dot = name.lastIndexOf('.');
+      var base = dot > 0 ? name.slice(0, dot) : name, ext = dot > 0 ? name.slice(dot) : '';
+      function attempt(n) {
+        var cand = n === 1 ? name : base + ' (' + n + ')' + ext;
+        return dir.getFileHandle(cand).then(function () { return attempt(n + 1); }, function () { return cand; });
+      }
+      return attempt(1);
+    }
+    function download(blob, name) {
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = name;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 120000);
+    }
+
+    // ---------- vykreslení karet ----------
+    var pending = new Set(), raf = 0;
+    function dirty(r) {
+      pending.add(r);
+      if (!raf) raf = requestAnimationFrame(function () { raf = 0; pending.forEach(render); pending.clear(); });
+    }
+    function render(r) {
+      var el = r.el;
+      el.classList.toggle('new', r.state === 'pending');
+      if (r.kind === 'link') return renderLink(r);
+      var n = r.files.length, total = 0, sel = 0, selSize = 0;
+      r.files.forEach(function (f) { total += f.size; if (f.sel) { sel++; selSize += f.size; } });
+      var head, sub = fmt(total) + ' · ' + ago(r.time), ic;
+      var done = r.files.filter(function (f) { return f.state === 'done'; }).length;
+      var failed = r.files.filter(function (f) { return f.state === 'failed'; }).length;
+      var acc = r.files.filter(function (f) { return f.state !== 'skipped' && f.state !== 'offered'; }).length;
+      switch (r.state) {
+        case 'pending': ic = '<div class="icon up">↓</div>'; head = r.device + ' wants to send ' + n + ' ' + word(n); break;
+        case 'accepted': ic = '<div class="spin"></div>'; head = 'Receiving ' + Math.min(done + 1, acc) + ' of ' + acc; break;
+        case 'declined': ic = '<div class="icon no">✕</div>'; head = 'Declined'; break;
+        case 'cancelled': ic = '<div class="icon no">✕</div>'; head = r.device + ' cancelled the transfer'; break;
+        case 'gone': ic = '<div class="icon no">✕</div>'; head = r.device + ' disconnected'; break;
+        default:
+          if (done === 0) { ic = '<div class="icon no">✕</div>'; head = 'Transfer failed'; }
+          else { ic = '<div class="icon ok">✓</div>'; head = 'Received ' + done + ' ' + word(done) + (failed ? ' · ' + failed + ' failed' : ''); }
+      }
+      var h = '<div class="bhead">' + ic + '<div class="msg">' + esc(head) + '<small>' + esc(sub) + '</small></div></div><ul>';
+      r.files.forEach(function (f, i) {
+        if (r.state === 'pending') {
+          h += '<li><label class="row"><input type="checkbox" class="chk" data-i="' + i + '"' + (f.sel ? ' checked' : '') + '>' +
+               '<span class="name">' + esc(f.name) + '</span><span class="st">' + fmt(f.size) + '</span></label></li>';
+          return;
+        }
+        var cls = '', st = fmt(f.size), pct = 0;
+        switch (f.state) {
+          case 'waiting': st = 'Waiting'; break;
+          case 'receiving': cls = 'up'; pct = f.size ? f.got / f.size * 100 : 100; st = fmt(f.got) + ' / ' + fmt(f.size); break;
+          case 'done': cls = 'done'; pct = 100; st = 'Saved'; break;
+          case 'failed': cls = 'fail'; st = 'Failed'; break;
+          case 'skipped': cls = 'skip'; st = 'Skipped'; break;
+          default: if (r.state !== 'done') { cls = 'skip'; st = r.state === 'declined' ? 'Declined' : 'Cancelled'; }
+        }
+        var thumb = f.preview ? '<img class="thumb" data-p="' + i + '" src="' + f.preview + '" alt="">' : '';
+        h += '<li class="' + cls + '"><div class="fileline">' + thumb + '<div class="grow"><div class="row"><span class="name">' + esc(f.savedAs || f.name) +
+             '</span><span class="st">' + esc(st) + '</span></div><div class="bar"><i style="width:' + pct.toFixed(1) + '%"></i></div></div></div></li>';
+      });
+      h += '</ul>';
+      if (r.state === 'pending') {
+        h += '<div class="actions"><button class="pill tonal" data-a="decline">Decline</button>' +
+             '<button class="pill filled" data-a="accept"' + (sel ? '' : ' disabled') + '>' +
+             (sel === n ? 'Accept all' : 'Accept ' + sel) + ' · ' + fmt(selSize) + '</button></div>';
+      }
+      el.innerHTML = h;
+      el.querySelectorAll('.chk').forEach(function (cb) {
+        cb.onchange = function () { r.files[+cb.dataset.i].sel = cb.checked; render(r); };
+      });
+      el.querySelectorAll('[data-a]').forEach(function (b) {
+        b.onclick = function () { if (b.dataset.a === 'accept') accept(r); else decline(r); };
+      });
+      el.querySelectorAll('[data-p]').forEach(function (img) {
+        img.onclick = function () { window.open(img.src, '_blank'); };
+      });
+    }
+    function renderLink(r) {
+      var url = isUrl(r.text);
+      var ic, head;
+      switch (r.state) {
+        case 'pending': ic = '<div class="icon up">↓</div>'; head = r.device + ' sent a ' + (url ? 'link' : 'note'); break;
+        case 'declined': ic = '<div class="icon no">✕</div>'; head = 'Dismissed'; break;
+        case 'cancelled': case 'gone': ic = '<div class="icon no">✕</div>'; head = r.device + ' withdrew it'; break;
+        default: ic = '<div class="icon ok">✓</div>'; head = r.outcome === 'opened' ? 'Link opened' : 'Copied to clipboard';
+      }
+      var body = url ? '<a href="' + esc(r.text.trim()) + '" target="_blank" rel="noopener">' + esc(r.text) + '</a>' : esc(r.text);
+      var h = '<div class="bhead">' + ic + '<div class="msg">' + esc(head) + '<small>' + esc(ago(r.time)) + '</small></div></div>' +
+              '<div class="linkbox">' + body + '</div>';
+      if (r.state === 'pending' || r.state === 'done') {
+        h += '<div class="actions">' + (r.state === 'pending' ? '<button class="pill tonal left" data-a="decline">Dismiss</button>' : '') +
+             '<button class="pill ' + (url ? 'outlined' : 'filled') + '" data-a="copy">Copy</button>' +
+             (url ? '<button class="pill filled" data-a="open">Open</button>' : '') + '</div>';
+      }
+      r.el.innerHTML = h;
+      r.el.querySelectorAll('[data-a]').forEach(function (b) {
+        b.onclick = function () { if (b.dataset.a === 'decline') decline(r); else linkAction(r, b.dataset.a); };
+      });
+      var a = r.el.querySelector('.linkbox a');
+      if (a) a.onclick = function (e) { e.preventDefault(); linkAction(r, 'open'); };
+    }
+    // čas „před X min“ obnovujeme
+    setInterval(function () { reqs.forEach(function (r) { if (r.state !== 'accepted') render(r); }); }, 30000);
+
+    window.addEventListener('beforeunload', function (e) {
+      if (reqs.some(function (r) { return r.state === 'accepted'; })) { e.preventDefault(); e.returnValue = ''; }
+    });
+  }
+
+  // ======================================================================
+  //  mobil – odesílá soubory
+  // ======================================================================
+  function sender(target) {
+    $('phone').hidden = false;
+    $('title').textContent = 'Send to PC';
+
+    var peer = null, conn = null, dc = null, open = false, retryT = 0, gen = 0;
+    var batches = [], queue = [], busy = false, waiters = {}, wakeLock = null, seq = 0;
+    var pick = $('pick'), input = $('file');
+
+    function deviceName() {
+      var u = navigator.userAgent;
+      if (/iPhone/.test(u)) return 'iPhone';
+      if (/iPad/.test(u) || (/Macintosh/.test(u) && navigator.maxTouchPoints > 1)) return 'iPad';
+      if (/Android/.test(u)) return 'Android phone';
+      if (/Mac/.test(u)) return 'Mac';
+      if (/Windows/.test(u)) return 'Windows PC';
+      return 'Phone';
+    }
+    function setConn(kind, text) {
+      $('conn').className = 'conn ' + kind;
+      $('conn').querySelector('.txt').textContent = text;
+      pick.classList.toggle('off', kind !== 'ok');
+      updateLinkBtn();
+    }
+
+    // ---------- spojení ----------
+    function connect() {
+      clearTimeout(retryT);
+      var my = ++gen;
+      setConn('wait', 'Connecting to your PC…');
+      if (!peer || peer.destroyed) {
+        peer = new Peer({ debug: 0 });
+        peer.on('open', function () { dial(); });
+        peer.on('error', function (e) {
+          if (e.type === 'peer-unavailable') setConn('err', 'Your PC is not online. Open the ScanDrop page on your PC.');
+          else if (e.type === 'network' || e.type === 'server-error' || e.type === 'socket-error' || e.type === 'socket-closed') {
+            setConn('err', 'No internet connection – retrying…');
+            try { peer.destroy(); } catch (x) {}
+          }
+          schedule();
+        });
+        peer.on('disconnected', function () { if (!peer.destroyed) { try { peer.reconnect(); } catch (x) {} } });
+      } else if (peer.open) dial();
+      else if (peer.disconnected) { try { peer.reconnect(); } catch (x) {} }
+
+      // když se do 20 s nespojíme, zkusíme to znovu
+      retryT = setTimeout(function () {
+        if (my !== gen || open) return;
+        setConn('err', 'Can\'t reach your PC. Is the ScanDrop page open there?');
+        try { if (conn) conn.close(); } catch (x) {}
+        schedule();
+      }, 20000);
+    }
+    function schedule() {
+      clearTimeout(retryT);
+      retryT = setTimeout(connect, 4000);
+    }
+    function dial() {
+      if (open) return;
+      var my = gen;
+      var c = peer.connect(PREFIX + target, { serialization: 'raw', reliable: true });
+      conn = c;
+      c.on('open', function () {
+        if (c !== conn) { c.close(); return; }
+        clearTimeout(retryT);
+        open = true;
+        dc = c.dataChannel;
+        dc.bufferedAmountLowThreshold = 1024 * 1024;
+        sendMsg({ t: 'hello', device: deviceName() });
+        setConn('ok', 'Connected to your PC');
+        // dávky čekající na spojení
+        batches.forEach(function (b) { if (b.state === 'queued') offer(b); });
+      });
+      c.on('data', onData);
+      c.on('close', function () { if (c === conn) lost(); });
+      c.on('error', function () { if (c === conn) lost(); });
+    }
+    function lost() {
+      if (!open) { schedule(); return; }
+      open = false; dc = null; conn = null;
+      Object.keys(waiters).forEach(function (k) { waiters[k](false); delete waiters[k]; });
+      batches.forEach(function (b) {
+        if (b.state === 'pending' || b.state === 'sending') {
+          b.state = 'failed';
+          (b.files || []).forEach(function (f) { if (f.state === 'waiting' || f.state === 'up' || f.state === 'offered') setFile(f, 'fail', 'Not sent'); });
+          setHead(b, 'no', 'Connection to your PC was lost', 'Try sending again');
+        }
+      });
+      queue = [];
+      setConn('err', 'Disconnected from your PC – reconnecting…');
+      schedule();
+    }
+    function sendMsg(o) { if (dc && dc.readyState === 'open') dc.send(JSON.stringify(o)); }
+
+    function onData(d) {
+      if (typeof d !== 'string') return;
+      var msg; try { msg = JSON.parse(d); } catch (e) { return; }
+      var b = batches.filter(function (x) { return x.id === msg.id; })[0];
+      if (!b) return;
+      if (msg.t === 'decision' && b.state === 'pending' && Array.isArray(msg.accept)) onDecision(b, msg.accept);
+      else if (msg.t === 'saved') { var k = b.id + ':' + msg.i; if (waiters[k]) { waiters[k](!!msg.ok); delete waiters[k]; } }
+      else if (msg.t === 'linkDone' && b.state === 'pending') {
+        if (msg.outcome === 'declined') { b.state = 'declined'; setHead(b, 'no', 'Dismissed on your PC'); b.items[0].li.className = 'skip'; }
+        else { b.state = 'done'; setHead(b, 'ok', msg.outcome === 'opened' ? 'Opened on your PC' : 'Copied on your PC'); }
+      }
+    }
+
+    // ---------- UI dávek ----------
+    function setHead(b, kind, text, small, cancel) {
+      var ic = kind === 'wait' ? '<div class="spin"></div>'
+             : kind === 'ok' ? '<div class="icon ok">✓</div>'
+             : kind === 'up' ? '<div class="icon up">↑</div>'
+             : '<div class="icon no">✕</div>';
+      b.head.innerHTML = ic + '<div class="msg">' + esc(text) + (small ? '<small>' + esc(small) + '</small>' : '') + '</div>' +
+        (cancel ? '<button type="button">Cancel</button>' : '');
+      if (cancel) b.head.querySelector('button').onclick = function () { cancelBatch(b); };
+    }
+    function setFile(f, cls, st) { f.li.className = cls; f.st.textContent = st; }
+    function makeCard(b) {
+      b.el = document.createElement('div');
+      b.el.className = 'batch';
+      b.head = document.createElement('div');
+      b.head.className = 'bhead';
+      b.list = document.createElement('ul');
+      b.el.appendChild(b.head); b.el.appendChild(b.list);
+      $('batches').insertBefore(b.el, $('batches').firstChild);
+    }
+
+    function addFiles(list) {
+      var files = Array.prototype.slice.call(list);
+      if (!files.length) return;
+      if (files.length > 500) { alert('Please pick at most 500 files at once.'); return; }
+      var b = { id: 'b' + (++seq) + rid(4), kind: 'files', files: [], state: 'queued' };
+      makeCard(b);
+      files.forEach(function (file) {
+        var f = { file: file, name: file.name || 'file', size: file.size, state: 'offered' };
+        f.li = document.createElement('li');
+        f.li.innerHTML = '<div class="row"><span class="name"></span><span class="st"></span></div><div class="bar"><i></i></div>';
+        f.li.querySelector('.name').textContent = f.name;
+        f.st = f.li.querySelector('.st'); f.st.textContent = fmt(f.size);
+        f.bar = f.li.querySelector('.bar > i');
+        b.list.appendChild(f.li);
+        b.files.push(f);
+      });
+      batches.push(b);
+      if (open) offer(b);
+      else setHead(b, 'wait', 'Waiting for connection…', '', true);
+    }
+    function offer(b) {
+      b.state = 'pending';
+      if (b.kind === 'link') {
+        sendMsg({ t: 'link', id: b.id, text: b.text });
+        setHead(b, 'wait', 'Waiting for your PC…', '', true);
+        return;
+      }
+      var total = b.files.reduce(function (s, f) { return s + f.size; }, 0);
+      sendMsg({ t: 'offer', id: b.id, files: b.files.map(function (f) { return { n: f.name, s: f.size }; }) });
+      setHead(b, 'wait', 'Waiting for approval on your PC', b.files.length + ' ' + word(b.files.length) + ' · ' + fmt(total), true);
+    }
+    function onDecision(b, acc) {
+      var n = 0;
+      b.files.forEach(function (f, i) {
+        if (acc[i]) { f.state = 'waiting'; n++; setFile(f, '', 'Waiting'); queue.push({ b: b, f: f, i: i }); }
+        else { f.state = 'skipped'; setFile(f, 'skip', 'Declined'); }
+      });
+      if (!n) { b.state = 'declined'; setHead(b, 'no', 'Declined on your PC'); return; }
+      b.state = 'sending'; b.total = n; b.done = 0; b.failed = 0;
+      progressHead(b);
+      pump();
+    }
+    function progressHead(b) {
+      setHead(b, 'up', 'Sending ' + Math.min(b.done + b.failed + 1, b.total) + ' of ' + b.total, 'Keep this page open', true);
+    }
+    function cancelBatch(b) {
+      if (b.state === 'queued') { b.state = 'cancelled'; }
+      else if (b.state === 'pending' || b.state === 'sending') { b.cancelled = true; sendMsg({ t: 'cancel', id: b.id }); b.state = 'cancelled'; }
+      else return;
+      queue = queue.filter(function (j) { return j.b !== b; });
+      (b.files || []).forEach(function (f) { if (f.state !== 'done' && f.state !== 'skipped') { f.state = 'skipped'; setFile(f, 'skip', 'Cancelled'); } });
+      if (b.items) b.items[0].li.className = 'skip';
+      setHead(b, 'no', 'Cancelled');
+    }
+
+    // ---------- samotné odesílání ----------
+    function pump() {
+      if (busy || !open || !queue.length) { if (!queue.length) releaseWake(); return; }
+      var job = queue.shift();
+      busy = true;
+      grabWake();
+      sendFile(job).then(function (ok) {
+        busy = false;
+        var b = job.b;
+        if (!b.cancelled && b.state === 'sending') {
+          if (ok) { b.done++; job.f.state = 'done'; setFile(job.f, 'done', 'Sent'); job.f.bar.style.width = '100%'; }
+          else { b.failed++; job.f.state = 'failed'; setFile(job.f, 'fail', 'Failed'); }
+          if (b.done + b.failed >= b.total) {
+            b.state = 'done';
+            if (b.done) setHead(b, 'ok', 'Sent ' + b.done + ' ' + word(b.done) + (b.failed ? ' · ' + b.failed + ' failed' : ''));
+            else setHead(b, 'no', 'Sending failed');
+          } else progressHead(b);
+        }
+        pump();
+      });
+    }
+    function waitDrain() {
+      return new Promise(function (res) {
+        var t = setTimeout(done, 250);
+        function done() { clearTimeout(t); if (dc) dc.onbufferedamountlow = null; res(); }
+        dc.onbufferedamountlow = done;
+      });
+    }
+    async function sendFile(job) {
+      var f = job.f, b = job.b, file = f.file;
+      try {
+        if (!open || b.cancelled) return false;
+        f.state = 'up'; setFile(f, 'up', '0%');
+        sendMsg({ t: 'begin', id: b.id, i: job.i });
+        var off = 0, last = 0;
+        while (off < file.size) {
+          var buf = await file.slice(off, off + READ).arrayBuffer();
+          for (var p = 0; p < buf.byteLength; p += CHUNK) {
+            if (!open || b.cancelled) return false;
+            while (dc.bufferedAmount > HIGH) { await waitDrain(); if (!open || b.cancelled) return false; }
+            dc.send(buf.slice(p, p + CHUNK));
+          }
+          off += buf.byteLength;
+          var now = Date.now();
+          if (now - last > 200) {
+            last = now;
+            var sent = Math.max(0, off - dc.bufferedAmount);
+            var pct = file.size ? sent / file.size * 100 : 100;
+            f.bar.style.width = pct.toFixed(1) + '%';
+            f.st.textContent = Math.floor(pct) + '%';
+          }
+        }
+        if (!open || b.cancelled) return false;
+        sendMsg({ t: 'end', id: b.id, i: job.i });
+        f.st.textContent = 'Saving…';
+        f.bar.style.width = '100%';
+        return await new Promise(function (res) { waiters[b.id + ':' + job.i] = res; });
+      } catch (e) {
+        return false;
+      }
+    }
+    function grabWake() {
+      if (wakeLock || !('wakeLock' in navigator)) return;
+      navigator.wakeLock.request('screen').then(function (w) { wakeLock = w; w.addEventListener('release', function () { wakeLock = null; }); }).catch(function () {});
+    }
+    function releaseWake() { if (wakeLock) { wakeLock.release().catch(function () {}); wakeLock = null; } }
+    document.addEventListener('visibilitychange', function () {
+      if (document.visibilityState === 'visible' && busy) grabWake();
+      if (document.visibilityState === 'visible' && !open) connect();
+    });
+
+    // ---------- výběr souborů ----------
+    input.addEventListener('change', function () { addFiles(input.files); input.value = ''; });
+    ['dragenter', 'dragover'].forEach(function (ev) { pick.addEventListener(ev, function (e) { e.preventDefault(); pick.classList.add('drag'); }); });
+    ['dragleave', 'drop'].forEach(function (ev) { pick.addEventListener(ev, function (e) { e.preventDefault(); pick.classList.remove('drag'); }); });
+    pick.addEventListener('drop', function (e) { if (open) addFiles(e.dataTransfer.files); });
+
+    // ---------- odkaz ----------
+    var li = $('linkInput'), ls = $('linkSend');
+    function updateLinkBtn() { ls.disabled = !li.value.trim() || !open; }
+    li.addEventListener('input', updateLinkBtn);
+    $('linkForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var text = li.value.trim();
+      if (!text || !open) return;
+      if (text.length > 16000) { alert('That text is too long.'); return; }
+      var b = { id: 'l' + (++seq) + rid(4), kind: 'link', text: text, state: 'queued' };
+      makeCard(b);
+      var item = { li: document.createElement('li') };
+      item.li.innerHTML = '<div class="text"></div>';
+      item.li.firstChild.textContent = text;
+      b.list.appendChild(item.li);
+      b.items = [item];
+      batches.push(b);
+      offer(b);
+      li.value = ''; updateLinkBtn(); li.blur();
+    });
+
+    window.addEventListener('pagehide', function () {
+      batches.forEach(function (b) { if (b.state === 'pending' || b.state === 'sending') sendMsg({ t: 'cancel', id: b.id }); });
+    });
+
+    connect();
+  }
+
+  function copy(text) {
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text).catch(fallback);
+    return Promise.resolve(fallback());
+    function fallback() {
+      var t = document.createElement('textarea');
+      t.value = text; t.style.position = 'fixed'; t.style.opacity = '0';
+      document.body.appendChild(t); t.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      t.remove();
+    }
+  }
+  function flash(btn, text) {
+    var old = btn.textContent; btn.textContent = text;
+    setTimeout(function () { btn.textContent = old; }, 1500);
+  }
+})();
+</script>
+</body>
+</html>
